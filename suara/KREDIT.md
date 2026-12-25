@@ -93,3 +93,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [414710](https://freesound.org/s/414710/) | Morning birds | fauzansensei |
 | [371881](https://freesound.org/s/371881/) | 161229-Four-Rooster-Calls-Bali.mp3 | Oxlaey |
 | [181716](https://freesound.org/s/181716/) | stirring coffee.wav | keweldog |
+| [202009](https://freesound.org/s/202009/) | pan hit7.wav | ryancacophony |
+| [202015](https://freesound.org/s/202015/) | pot hit 2.wav | ryancacophony |
+| [202016](https://freesound.org/s/202016/) | pot hit 1.wav | ryancacophony |
+| [161657](https://freesound.org/s/161657/) | Skillet Hit | tm1000 |

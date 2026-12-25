@@ -89,3 +89,6 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [399618](https://freesound.org/s/399618/) | Clearing throat #2.MP3 | SoundsForHim |
 | [261336](https://freesound.org/s/261336/) | Slowmo Voice Growl.wav | Stereo Surgeon |
 | [220058](https://freesound.org/s/220058/) | kargyraa Throat Singing | Hjaarlmarch |
+| [427085](https://freesound.org/s/427085/) | Forest Birds singing | Maxyspb |
+| [414710](https://freesound.org/s/414710/) | Morning birds | fauzansensei |
+| [371881](https://freesound.org/s/371881/) | 161229-Four-Rooster-Calls-Bali.mp3 | Oxlaey |

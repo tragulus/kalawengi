@@ -70,3 +70,4 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [318089](https://freesound.org/s/318089/) | Sigh_3_Female | Drkvixn91 |
 | [343878](https://freesound.org/s/343878/) | big gasp.wav | Reitanna |
 | [112557](https://freesound.org/s/112557/) | Frightened Breathing.aiff | nickrave |
+| [346663](https://freesound.org/s/346663/) | Baby Cry.wav | Adam_N |

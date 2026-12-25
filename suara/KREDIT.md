@@ -62,3 +62,11 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
 | [434352](https://freesound.org/s/434352/) | 2 distant thunder claps.wav | mattoad |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
+| [363586](https://freesound.org/s/363586/) | Cute scared little girl gasp | SkyRaeVoicing |
+| [315833](https://freesound.org/s/315833/) | shriek 8.aiff | benjaminharveydesign |
+| [203230](https://freesound.org/s/203230/) | child giggle | RaspberryTickle |
+| [315828](https://freesound.org/s/315828/) | shriek 3 and laugh.aiff | benjaminharveydesign |
+| [416702](https://freesound.org/s/416702/) | Baby Laugh.wav | FunWithSound |
+| [318089](https://freesound.org/s/318089/) | Sigh_3_Female | Drkvixn91 |
+| [343878](https://freesound.org/s/343878/) | big gasp.wav | Reitanna |
+| [112557](https://freesound.org/s/112557/) | Frightened Breathing.aiff | nickrave |

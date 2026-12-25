@@ -50,7 +50,6 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [396048](https://freesound.org/s/396048/) | hard breath.wav | rezidentevil |
 | [398734](https://freesound.org/s/398734/) | owl.wav | Anthousai |
 | [398944](https://freesound.org/s/398944/) | 151920_carroll27_exhale_mono.aif | carroll27 |
-| [399326](https://freesound.org/s/399326/) | thunder - thunder roll 02.wav | Anthousai |
 | [403048](https://freesound.org/s/403048/) | water_forest_stream_03_l.wav | teadrinker |
 | [405705](https://freesound.org/s/405705/) | found matress hit.wav | apinasaundi |
 | [414064](https://freesound.org/s/414064/) | Distant Thunder isolated.wav | dr19 |
@@ -60,7 +59,6 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [430977](https://freesound.org/s/430977/) | Big impact.wav | AudioPapkin |
 | [431746](https://freesound.org/s/431746/) | bird_4.wav | 0b111 |
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
-| [434352](https://freesound.org/s/434352/) | 2 distant thunder claps.wav | mattoad |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
 | [363586](https://freesound.org/s/363586/) | Cute scared little girl gasp | SkyRaeVoicing |
 | [315833](https://freesound.org/s/315833/) | shriek 8.aiff | benjaminharveydesign |
@@ -71,3 +69,19 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [343878](https://freesound.org/s/343878/) | big gasp.wav | Reitanna |
 | [112557](https://freesound.org/s/112557/) | Frightened Breathing.aiff | nickrave |
 | [346663](https://freesound.org/s/346663/) | Baby Cry.wav | Adam_N |
+| [429185](https://freesound.org/s/429185/) | SCOPS OWL - 1 | SamuelGremaud |
+| [181134](https://freesound.org/s/181134/) | Church_Barn_Owl.aif | ikbenraar |
+| [86343](https://freesound.org/s/86343/) | Nightjar short.aif | surrey_film |
+| [152325](https://freesound.org/s/152325/) | Plaintive cuckoo Cacamantis merulinus.mp3 | lomboy |
+| [71666](https://freesound.org/s/71666/) | KäuzchenElte(Cut).wav | eltenjohn |
+| [414400](https://freesound.org/s/414400/) | Mineiros Brasil selva - 3.12.17 - midnight frog chorus short.wav | samwd |
+| [378633](https://freesound.org/s/378633/) | fire_match.wav | 13FPanska_Kolar_Jan |
+| [243778](https://freesound.org/s/243778/) | peal of thunder close | bastipictures |
+| [253953](https://freesound.org/s/253953/) | Thunder 1 | Yoyodaman234 |
+| [434126](https://freesound.org/s/434126/) | Thunder.wav | goinon |
+| [427417](https://freesound.org/s/427417/) | Thunder big (wav) | s-light |
+| [341947](https://freesound.org/s/341947/) | Thunder indoor 2.wav | Qwirkie |
+| [166157](https://freesound.org/s/166157/) | Scream_male.wav | Adam_N |
+| [208893](https://freesound.org/s/208893/) | Scream, female x2 | peridactyloptrix |
+| [132929](https://freesound.org/s/132929/) | Explosion and Rubble/Debris | CkSned |
+| [369981](https://freesound.org/s/369981/) | Stone dropping to ground_northern87 | northern87 |

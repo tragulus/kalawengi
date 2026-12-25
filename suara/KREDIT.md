@@ -9,7 +9,7 @@ Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPL
 
 ## Suara "permisi"
 
-`permisi` dari Mozilla Common Voice bahasa Indonesia (klip 22967143), lisensi CC0.
+`permisi` dan `permisi_w` dari Mozilla Common Voice bahasa Indonesia (klip 22967143 dan 25486912), lisensi CC0.
 
 ## Azan
 

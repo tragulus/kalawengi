@@ -85,3 +85,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [208893](https://freesound.org/s/208893/) | Scream, female x2 | peridactyloptrix |
 | [132929](https://freesound.org/s/132929/) | Explosion and Rubble/Debris | CkSned |
 | [369981](https://freesound.org/s/369981/) | Stone dropping to ground_northern87 | northern87 |
+| [427972](https://freesound.org/s/427972/) | male grunt.wav | lipalearning |
+| [399618](https://freesound.org/s/399618/) | Clearing throat #2.MP3 | SoundsForHim |
+| [261336](https://freesound.org/s/261336/) | Slowmo Voice Growl.wav | Stereo Surgeon |
+| [220058](https://freesound.org/s/220058/) | kargyraa Throat Singing | Hjaarlmarch |

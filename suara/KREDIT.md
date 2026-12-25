@@ -70,6 +70,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [429802](https://freesound.org/s/429802/) | Pasos Tierra.wav | Camilo_Vargas13 |
 | [430977](https://freesound.org/s/430977/) | Big impact.wav | AudioPapkin |
 | [431746](https://freesound.org/s/431746/) | bird_4.wav | 0b111 |
+| [400503](https://freesound.org/s/400503/) | EvilManLaugh.wav (tawa genderuwo) | bbakersvoice |
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
 | [363586](https://freesound.org/s/363586/) | Cute scared little girl gasp | SkyRaeVoicing |

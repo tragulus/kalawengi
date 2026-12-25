@@ -22,14 +22,21 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [51174](https://freesound.org/s/51174/) | Zipper Unzip 1 (Fast).wav | RutgerMuller |
 | [51176](https://freesound.org/s/51176/) | Zipper Unzip 3 (Slow) .wav | RutgerMuller |
 | [119086](https://freesound.org/s/119086/) | Footsteps; sloshing_1-2.aif | domrodrig |
+| [124372](https://freesound.org/s/124372/) | 23 FIACCOLA PASS.aiff | lollosound |
 | [125549](https://freesound.org/s/125549/) | urination.wav | krissyeliot |
 | [141440](https://freesound.org/s/141440/) | rain on a tarp.mp3 | freezound5 |
 | [149966](https://freesound.org/s/149966/) | Muffled Distant Explosion | NenadSimic |
 | [164472](https://freesound.org/s/164472/) | Crack of branch 3.wav | Adam_N |
+| [181577](https://freesound.org/s/181577/) | Whoosh.wav | kingsrow |
+| [186932](https://freesound.org/s/186932/) | fire_explosion.wav | ReadeOnly |
 | [187136](https://freesound.org/s/187136/) | BodyFall.wav | 000600 |
 | [193811](https://freesound.org/s/193811/) | Four_Voices_Whispering_2.wav | geoneo0 |
 | [211003](https://freesound.org/s/211003/) | Paper Crumple.mp3 | MrOmNomNom3 |
+| [237402](https://freesound.org/s/237402/) | Match Sizzle 01 | squareal |
+| [237407](https://freesound.org/s/237407/) | Match Sizzle 02 | squareal |
 | [241591](https://freesound.org/s/241591/) | pandoramachineannalisaloefflerscreams_03.flac | pushkin |
+| [249418](https://freesound.org/s/249418/) | Fire Burning Loop | midimagician |
+| [249809](https://freesound.org/s/249809/) | Waving Torch.wav | spookymodem |
 | [280205](https://freesound.org/s/280205/) | flapping cloth.wav | memuse |
 | [344415](https://freesound.org/s/344415/) | Male Gasp 4.wav | jawbutch |
 | [344887](https://freesound.org/s/344887/) | Sound Of Strong Wind.mp3 | thearxx08 |

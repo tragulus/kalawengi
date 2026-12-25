@@ -110,3 +110,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [202015](https://freesound.org/s/202015/) | pot hit 2.wav | ryancacophony |
 | [202016](https://freesound.org/s/202016/) | pot hit 1.wav | ryancacophony |
 | [161657](https://freesound.org/s/161657/) | Skillet Hit | tm1000 |
+
+## Huruf
+
+Tulisan tangan di buku tamu: La Belle Aurore dan Nothing You Could Do, Kimberly Geswein, SIL Open Font License 1.1 (Google Fonts), dipotong hanya huruf Latin.

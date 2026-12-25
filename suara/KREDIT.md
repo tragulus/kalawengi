@@ -7,6 +7,10 @@ Semua berkas di folder ini sudah dipotong, disaring, dicampur, dan diratakan vol
 `gong`, `kenong`, `kethuk`, `sb*`, `sp*`, `klik`, `m_*` (musik latar), serta bahan untuk `l_drone` dan `gemuruh`.
 Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPLE-LIBRARY), Copyright (c) 2014 Digitopia - Casa da Música, Artistic License 2.0 (teksnya di `LISENSI-GAMELAN.txt`). Versi aslinya ada di tautan itu.
 
+## Azan
+
+`azan` dari rekaman [Call to prayer from the Prophet's mosque](https://freesound.org/s/33937/) oleh ejaz215, lisensi [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Diubah: diambil bagian awalnya, disaring, diberi gema, dan dipelankan supaya terdengar jauh.
+
 ## Suara orang
 
 `nenek*`, `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.

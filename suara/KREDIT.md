@@ -1,0 +1,57 @@
+# Asal suara
+
+Semua berkas di folder ini sudah dipotong, disaring, dicampur, dan diratakan volumenya untuk Kalawengi, jadi bukan lagi berkas aslinya.
+
+## Gamelan
+
+`gong`, `kenong`, `kethuk`, `sb*`, `sp*`, `klik`, `m_*` (musik latar), serta bahan untuk `l_drone` dan `gemuruh`.
+Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPLE-LIBRARY), Copyright (c) 2014 Digitopia - Casa da Música, Artistic License 2.0 (teksnya di `LISENSI-GAMELAN.txt`). Versi aslinya ada di tautan itu.
+
+## Suara orang
+
+`nenek*`, `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
+
+## Suara lainnya
+
+Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), diambil lewat kumpulan [FSD50K](https://huggingface.co/datasets/Fhrozen/FSD50k).
+
+| Freesound | Judul | Perekam |
+|---|---|---|
+| [10347](https://freesound.org/s/10347/) | 4th dimension banshee death.aif | batchku |
+| [10360](https://freesound.org/s/10360/) | fingernails won't save you 2.aif | batchku |
+| [51174](https://freesound.org/s/51174/) | Zipper Unzip 1 (Fast).wav | RutgerMuller |
+| [51176](https://freesound.org/s/51176/) | Zipper Unzip 3 (Slow) .wav | RutgerMuller |
+| [119086](https://freesound.org/s/119086/) | Footsteps; sloshing_1-2.aif | domrodrig |
+| [125549](https://freesound.org/s/125549/) | urination.wav | krissyeliot |
+| [141440](https://freesound.org/s/141440/) | rain on a tarp.mp3 | freezound5 |
+| [149966](https://freesound.org/s/149966/) | Muffled Distant Explosion | NenadSimic |
+| [164472](https://freesound.org/s/164472/) | Crack of branch 3.wav | Adam_N |
+| [187136](https://freesound.org/s/187136/) | BodyFall.wav | 000600 |
+| [193811](https://freesound.org/s/193811/) | Four_Voices_Whispering_2.wav | geoneo0 |
+| [211003](https://freesound.org/s/211003/) | Paper Crumple.mp3 | MrOmNomNom3 |
+| [241591](https://freesound.org/s/241591/) | pandoramachineannalisaloefflerscreams_03.flac | pushkin |
+| [280205](https://freesound.org/s/280205/) | flapping cloth.wav | memuse |
+| [344415](https://freesound.org/s/344415/) | Male Gasp 4.wav | jawbutch |
+| [344887](https://freesound.org/s/344887/) | Sound Of Strong Wind.mp3 | thearxx08 |
+| [350578](https://freesound.org/s/350578/) | Calm Wind | Equality_X12 |
+| [360702](https://freesound.org/s/360702/) | Large_crowd_far_away_stereo.wav | eguobyte |
+| [370864](https://freesound.org/s/370864/) | Field-recording at night at Brazil Thick vegetation.wav | Mrthenoronha |
+| [377737](https://freesound.org/s/377737/) | Female groaning creepy | BlueSiren |
+| [387225](https://freesound.org/s/387225/) | Rainy Woods Ambience.wav | morganpurkis |
+| [389609](https://freesound.org/s/389609/) | Crows-Clean_mixdown.wav | 16coreyn |
+| [395736](https://freesound.org/s/395736/) | Terror scream: grito de terror caro 2.wav | Splushionsindasky |
+| [396048](https://freesound.org/s/396048/) | hard breath.wav | rezidentevil |
+| [398734](https://freesound.org/s/398734/) | owl.wav | Anthousai |
+| [398944](https://freesound.org/s/398944/) | 151920_carroll27_exhale_mono.aif | carroll27 |
+| [399326](https://freesound.org/s/399326/) | thunder - thunder roll 02.wav | Anthousai |
+| [403048](https://freesound.org/s/403048/) | water_forest_stream_03_l.wav | teadrinker |
+| [405705](https://freesound.org/s/405705/) | found matress hit.wav | apinasaundi |
+| [414064](https://freesound.org/s/414064/) | Distant Thunder isolated.wav | dr19 |
+| [421791](https://freesound.org/s/421791/) | Walking through leaves | markbolden |
+| [423331](https://freesound.org/s/423331/) | Clad Quarter 4 | greenvwbeetle |
+| [429802](https://freesound.org/s/429802/) | Pasos Tierra.wav | Camilo_Vargas13 |
+| [430977](https://freesound.org/s/430977/) | Big impact.wav | AudioPapkin |
+| [431746](https://freesound.org/s/431746/) | bird_4.wav | 0b111 |
+| [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
+| [434352](https://freesound.org/s/434352/) | 2 distant thunder claps.wav | mattoad |
+| [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |

@@ -119,6 +119,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [383664](https://freesound.org/s/383664/) | Standup_Bass_Stop_Bartok_E1.wav | pjcohen |
 | [372860](https://freesound.org/s/372860/) | Cello Section - tremolo - E2 (trem_E1_v2_1.wav) | Samulis |
 | [90741](https://freesound.org/s/90741/) | Orch Hit.wav | BigDumbWeirdo |
+| [369295](https://freesound.org/s/369295/) | Coughing.wav | georgisound |
 
 ## Huruf
 

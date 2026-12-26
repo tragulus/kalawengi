@@ -34,7 +34,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [125549](https://freesound.org/s/125549/) | urination.wav | krissyeliot |
 | [141440](https://freesound.org/s/141440/) | rain on a tarp.mp3 | freezound5 |
 | [149966](https://freesound.org/s/149966/) | Muffled Distant Explosion | NenadSimic |
-| [164472](https://freesound.org/s/164472/) | Crack of branch 3.wav | Adam_N |
+| [378292](https://freesound.org/s/378292/) | destruction of tree branch.wav (ranting patah) | 13GPanska_Langerova_Lucie |
 | [181577](https://freesound.org/s/181577/) | Whoosh.wav | kingsrow |
 | [186932](https://freesound.org/s/186932/) | fire_explosion.wav | ReadeOnly |
 | [187136](https://freesound.org/s/187136/) | BodyFall.wav | 000600 |
@@ -68,6 +68,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [431746](https://freesound.org/s/431746/) | bird_4.wav | 0b111 |
 | [400503](https://freesound.org/s/400503/) | EvilManLaugh.wav (tawa genderuwo) | bbakersvoice |
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
+| [183565](https://freesound.org/s/183565/) | woman humming (senandung Kuntilanak) | PSsoundproject |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
 | [171765](https://freesound.org/s/171765/) | My_son_scream.mp3 | looser99 |
 | [243765](https://freesound.org/s/243765/) | Skateboard rolling down concrete ramp.wav (kelapa menggelinding) | Bruno_Garcez |

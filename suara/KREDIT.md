@@ -106,6 +106,19 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [202015](https://freesound.org/s/202015/) | pot hit 2.wav | ryancacophony |
 | [202016](https://freesound.org/s/202016/) | pot hit 1.wav | ryancacophony |
 | [161657](https://freesound.org/s/161657/) | Skillet Hit | tm1000 |
+| [373790](https://freesound.org/s/373790/) | Solo Violin - tremolo - F#6 (LLVln_trem_G5_v1_rr1.wav) | Samulis |
+| [373796](https://freesound.org/s/373796/) | Solo Violin - tremolo - C6 (LLVln_trem_C5_v2_rr1.wav) | Samulis |
+| [374613](https://freesound.org/s/374613/) | Violin Section - tremolo - B5 (VlnEns_Trem_B4_v2.wav) | Samulis |
+| [373838](https://freesound.org/s/373838/) | Solo Violin - spiccato - A6 (LLVln_spic_A5_v1_rr2.wav) | Samulis |
+| [373827](https://freesound.org/s/373827/) | Solo Violin - spiccato - C7 (LLVln_spic_C6_v2_rr1.wav) | Samulis |
+| [373834](https://freesound.org/s/373834/) | Solo Violin - spiccato - F#6 (LLVln_spic_G5_v2_rr1.wav) | Samulis |
+| [373860](https://freesound.org/s/373860/) | Solo Violin - spiccato - E6 (LLVln_spic_E5_v2_rr2.wav) | Samulis |
+| [374572](https://freesound.org/s/374572/) | Violin Section - spiccato - D6 (VlnEns_Spic_D5_v2_rr2.wav) | Samulis |
+| [374409](https://freesound.org/s/374409/) | Viola Section - spiccato - D6 (Violas_spic_D5_v2_rr1.wav) | Samulis |
+| [255111](https://freesound.org/s/255111/) | CinematicBoom_Re-created_Rhapsodize.wav | rhapsodize |
+| [383664](https://freesound.org/s/383664/) | Standup_Bass_Stop_Bartok_E1.wav | pjcohen |
+| [372860](https://freesound.org/s/372860/) | Cello Section - tremolo - E2 (trem_E1_v2_1.wav) | Samulis |
+| [90741](https://freesound.org/s/90741/) | Orch Hit.wav | BigDumbWeirdo |
 
 ## Huruf
 

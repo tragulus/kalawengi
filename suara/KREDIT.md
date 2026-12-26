@@ -70,6 +70,9 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
 | [171765](https://freesound.org/s/171765/) | My_son_scream.mp3 | looser99 |
+| [243765](https://freesound.org/s/243765/) | Skateboard rolling down concrete ramp.wav (kelapa menggelinding) | Bruno_Garcez |
+| [420402](https://freesound.org/s/420402/) | Toy car rolling in.wav (kelapa menggelinding) | domestophonics |
+| [405613](https://freesound.org/s/405613/) | Male Dark/Evil Chuckle (tawa kelapa) | cacti225 |
 | [203230](https://freesound.org/s/203230/) | child giggle | RaspberryTickle |
 | [315828](https://freesound.org/s/315828/) | shriek 3 and laugh.aiff | benjaminharveydesign |
 | [416702](https://freesound.org/s/416702/) | Baby Laugh.wav | FunWithSound |

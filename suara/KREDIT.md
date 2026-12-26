@@ -69,8 +69,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 | [400503](https://freesound.org/s/400503/) | EvilManLaugh.wav (tawa genderuwo) | bbakersvoice |
 | [433921](https://freesound.org/s/433921/) | Woman laugh | Kalibrk |
 | [434548](https://freesound.org/s/434548/) | Scared Breathing 2.flac | TheCurlyOne |
-| [363586](https://freesound.org/s/363586/) | Cute scared little girl gasp | SkyRaeVoicing |
-| [315833](https://freesound.org/s/315833/) | shriek 8.aiff | benjaminharveydesign |
+| [171765](https://freesound.org/s/171765/) | My_son_scream.mp3 | looser99 |
 | [203230](https://freesound.org/s/203230/) | child giggle | RaspberryTickle |
 | [315828](https://freesound.org/s/315828/) | shriek 3 and laugh.aiff | benjaminharveydesign |
 | [416702](https://freesound.org/s/416702/) | Baby Laugh.wav | FunWithSound |

@@ -15,10 +15,6 @@ Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPL
 
 `azan` dari rekaman [Call to prayer from the Prophet's mosque](https://freesound.org/s/33937/) oleh ejaz215, lisensi [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Diubah: diambil bagian awalnya, disaring, diberi gema, dan dipelankan supaya terdengar jauh.
 
-## Suara Mbah Karso
-
-`karso*` adalah rekaman suara asli oleh rtpn, diolah supaya terdengar lebih tua, dan `karso6*` diberi efek radio.
-
 ## Suara orang
 
 `nenek*`, `simbok*` (nenek di ladang), `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.

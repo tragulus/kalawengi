@@ -4,7 +4,7 @@ Semua berkas di folder ini sudah dipotong, disaring, dicampur, dan diratakan vol
 
 ## Gamelan
 
-`gong`, `kenong`, `kethuk`, `sb*`, `sp*`, `klik`, `m_*` (musik latar), serta bahan untuk `l_drone` dan `gemuruh`.
+`gong`, `gong_gema`, `kenong`, `kethuk`, `sb*`, `sp*`, `klik`, `m_*` (musik latar), serta bahan untuk `l_drone` dan `gemuruh`.
 Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPLE-LIBRARY), Copyright (c) 2014 Digitopia - Casa da Música, Artistic License 2.0 (teksnya di `LISENSI-GAMELAN.txt`). Versi aslinya ada di tautan itu.
 
 ## Suara "permisi"

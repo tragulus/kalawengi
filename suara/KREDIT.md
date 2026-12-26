@@ -19,6 +19,8 @@ Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPL
 
 `nenek*`, `simbok*` (nenek di ladang), `putri*`, `romb*` (pendaki di Pos Bayangan), `bisik_e*`, `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
 
+Lagu tema "Kidung Sunyi" (`kidung_depan`, `kidung_akhir`) dibuat oleh pemilik proyek untuk game ini.
+
 ## Suara lainnya
 
 Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), diambil lewat kumpulan [FSD50K](https://huggingface.co/datasets/Fhrozen/FSD50k).

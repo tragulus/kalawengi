@@ -17,7 +17,7 @@ Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPL
 
 ## Suara orang
 
-`nenek*`, `simbok*` (nenek di ladang), `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
+`nenek*`, `simbok*` (nenek di ladang), `putri*`, `romb*` (pendaki di Pos Bayangan), `bisik_e*`, `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
 
 ## Suara lainnya
 
@@ -123,3 +123,7 @@ Dari Freesound, semuanya berlisensi [CC0 1.0](https://creativecommons.org/public
 ## Huruf
 
 Tulisan tangan di buku tamu: La Belle Aurore dan Nothing You Could Do, Kimberly Geswein, SIL Open Font License 1.1 (Google Fonts), dipotong hanya huruf Latin.
+
+## Geraman macan putih
+
+`macan` dari rekaman geraman singa [lion_growls](https://freesound.org/s/270383/) oleh stratcat322, dari rekaman roman_cgr, lisensi CC0. Dipotong dan diberi gema.

@@ -21,7 +21,7 @@ Dari [CDM Gamelan Sample Library](https://github.com/Digitopia/CDM-GAMELAN-SAMPL
 
 ## Suara orang
 
-`nenek*`, `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
+`nenek*`, `simbok*` (nenek di ladang), `jauh*`, `ibu`, `warga`, dan `l_pasar` dibuat dengan AI (text-to-speech) oleh pemilik proyek, lalu diolah lagi.
 
 ## Suara lainnya
 
